@@ -1,0 +1,11 @@
+{
+  "buildCommand": "echo 'Pre-built files - no build needed'",
+  "outputDirectory": ".",
+  "public": true,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
